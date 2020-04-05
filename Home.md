@@ -4,8 +4,9 @@
 
 2.
 [ Verkefni 2](https://www.tinkercad.com/things/5Gjc6nZK6QG-swanky-esboo-rottis/editel?tenant=circuits?sharecode=llKy-ZggvqekvtU2OJoj4lccKC7NfLB1Pf0CbyfSLsw)
+
 3. 
-  I.
-  II. SDA er klukku tenging en SDA er Data tengning
-  III. 
+ ### I.
+ ### II. SDA er klukku tenging en SDA er Data tengning
+ ### III. 
 4.
